@@ -1,0 +1,304 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no">
+    <title>Caztros XAU/USD Room | Official Hub</title>
+
+    <script>
+    !function(f,b,e,v,n,t,s)
+    {if(f.fbq)return;n=f.fbq=function(){n.callMethod?
+    n.callMethod.apply(n,arguments):n.queue.push(arguments)};
+    if(!f._fbq)f._fbq=n;n.push=n;n.loaded=!0;n.version='2.0';
+    n.queue=[];t=b.createElement(e);t.async=!0;
+    t.src=v;s=b.getElementsByTagName(e)[0];
+    s.parentNode.insertBefore(t,s)}(window, document,'script',
+    'https://connect.facebook.net/en_US/fbevents.js');
+    fbq('init', '27984760267792200'); 
+    fbq('track', 'PageView');
+    </script>
+    <noscript><img height="1" width="1" style="display:none"
+    src="https://www.facebook.com/tr?id=27984760267792200&ev=PageView&noscript=1"
+    /></noscript>
+    <style>
+        :root {
+            --gold-light: #f3e0aa;
+            --gold-mid: #d4af37;
+            --gold-dark: #aa841e;
+            --gold-glow: rgba(212, 175, 55, 0.35);
+            --bg-dark: #070709;
+            --text-light: #f8fafc;
+            --text-muted: #64748b;
+        }
+
+        body {
+            margin: 0;
+            padding: 0;
+            font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+            background-color: var(--bg-dark);
+            background-image: 
+                radial-gradient(at top center, rgba(35, 30, 15, 0.9) 0%, transparent 65%),
+                radial-gradient(at bottom center, #000000 0%, transparent 100%);
+            color: var(--text-light);
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            min-height: 100vh;
+            overflow-x: hidden;
+        }
+
+        .page-container {
+            width: 100%;
+            display: block;
+            padding: 20px 0;
+            box-sizing: border-box;
+        }
+
+        .luxury-trading-card {
+            background: linear-gradient(135deg, rgba(22, 22, 26, 0.9) 0%, rgba(11, 11, 13, 0.98) 100%);
+            width: 90%;
+            max-width: 400px;
+            margin: 0 auto;
+            padding: 40px 24px;
+            border-radius: 36px;
+            text-align: center;
+            border: 1px solid rgba(212, 175, 55, 0.18);
+            box-shadow: 0 25px 55px rgba(0, 0, 0, 0.85), 
+                        0 0 35px rgba(212, 175, 55, 0.05);
+            position: relative;
+            box-sizing: border-box;
+        }
+
+        /* Gold Core Circular Image Masking */
+        .profile-gold-ring {
+            position: relative;
+            width: 130px;
+            height: 130px;
+            margin: 0 auto 20px auto;
+            border-radius: 50%;
+            padding: 3px;
+            background: linear-gradient(135deg, var(--gold-mid), #222226, var(--gold-dark));
+            box-shadow: 0 10px 25px rgba(0, 0, 0, 0.6), 0 0 20px var(--gold-glow);
+            overflow: hidden;
+            box-sizing: border-box;
+        }
+
+        .avatar-internal {
+            width: 100%;
+            height: 100%;
+            border-radius: 50%;
+            object-fit: cover;
+            display: block;
+            background: #000000;
+        }
+
+        .verified-badge {
+            position: absolute;
+            bottom: 4px;
+            right: 4px;
+            width: 26px;
+            height: 26px;
+            background: #3897f0;
+            border-radius: 50%;
+            border: 2.5px solid #16161a;
+            z-index: 3;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+        }
+        .verified-badge svg { width: 13px; height: 13px; fill: #ffffff; }
+
+        .terminal-node {
+            display: inline-block;
+            background: linear-gradient(90deg, rgba(212, 175, 55, 0.08) 0%, rgba(212, 175, 55, 0.18) 100%);
+            color: var(--gold-light);
+            border: 1px solid rgba(212, 175, 55, 0.35);
+            padding: 5px 16px;
+            border-radius: 50px;
+            font-size: 10px;
+            font-weight: 800;
+            margin-bottom: 20px;
+            text-transform: uppercase;
+            letter-spacing: 1.5px;
+        }
+
+        h1 {
+            font-size: 26px;
+            margin: 0 0 8px 0;
+            font-weight: 900;
+            text-transform: uppercase;
+            letter-spacing: 1px;
+            background: linear-gradient(135deg, #ffffff 40%, var(--gold-mid) 100%);
+            -webkit-background-clip: text;
+            -webkit-text-fill-color: transparent;
+        }
+
+        .subscriber-counter {
+            font-size: 13px;
+            color: var(--text-muted);
+            font-weight: 700;
+            margin-bottom: 25px;
+            letter-spacing: 0.5px;
+        }
+
+        .analysis-box {
+            background: rgba(6, 6, 8, 0.6);
+            padding: 20px 18px;
+            border-radius: 20px;
+            margin-bottom: 30px;
+            border: 1px solid rgba(212, 175, 55, 0.12);
+            border-left: 4px solid var(--gold-mid);
+            text-align: left;
+        }
+
+        .analysis-box p {
+            margin: 12px 0;
+            font-size: 14px;
+            font-weight: 700;
+            color: #e2e8f0;
+            display: flex;
+            align-items: center;
+        }
+
+        .analysis-box p:first-child { margin-top: 0; }
+        .analysis-box p:last-child { margin-bottom: 0; }
+
+        .analysis-box span {
+            color: var(--gold-mid);
+            margin-right: 12px;
+            font-size: 14px;
+            text-shadow: 0 0 6px var(--gold-dark);
+        }
+
+        /* Premium Brushed Gold Pill CTA Interface */
+        .cta-button-pill {
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            gap: 10px;
+            width: 100%;
+            padding: 18px 0;
+            background: linear-gradient(135deg, var(--gold-light) 0%, var(--gold-mid) 50%, var(--gold-dark) 100%);
+            color: #000000;
+            text-decoration: none;
+            border-radius: 50px;
+            font-size: 18px;
+            font-weight: 900;
+            text-transform: uppercase;
+            letter-spacing: 1px;
+            border: none;
+            cursor: pointer;
+            position: relative;
+            overflow: hidden;
+            box-shadow: 0 12px 28px rgba(212, 175, 55, 0.2), 
+                        inset 0 2px 4px rgba(255, 255, 255, 0.4);
+            box-sizing: border-box;
+            transition: transform 0.1s ease;
+        }
+
+        .tg-vector-icon {
+            width: 22px;
+            height: 22px;
+            fill: #000000;
+            display: inline-block;
+        }
+
+        /* Dynamic Reflection Overlay */
+        .cta-button-pill::after {
+            content: '';
+            position: absolute;
+            top: 0; left: -100%;
+            width: 100%; height: 100%;
+            background: linear-gradient(90deg, transparent, rgba(255, 255, 255, 0.45), transparent);
+            transform: skewX(-25deg);
+            animation: crystalSheen 4s infinite ease-in-out;
+        }
+
+        @keyframes crystalSheen {
+            0% { left: -100%; }
+            18% { left: 120%; }
+            100% { left: 120%; }
+        }
+
+        .cta-button-pill:active {
+            transform: scale(0.97);
+        }
+
+        .disclaimer-row {
+            margin-top: 25px;
+            font-size: 11px;
+            color: var(--text-muted);
+            font-weight: 600;
+            text-transform: uppercase;
+            letter-spacing: 0.5px;
+            line-height: 1.5;
+        }
+        
+        .disclaimer-row strong {
+            color: var(--gold-mid);
+        }
+
+        /* Mobile Viewport Compression Fixes */
+        @media (max-height: 650px) {
+            .luxury-trading-card { padding: 25px 20px; }
+            .profile-gold-ring { width: 105px; height: 105px; margin-bottom: 15px; }
+            h1 { font-size: 22px; }
+            .analysis-box { margin-bottom: 20px; padding: 12px 15px; }
+            .cta-button-pill { padding: 15px 0; font-size: 16px; }
+        }
+    </style>
+</head>
+<body>
+
+    <div class="page-container">
+        <div class="luxury-trading-card">
+            
+            <div class="profile-gold-ring">
+                <img src="https://i.ibb.co/6c01DSXr/image.jpg" alt="Caztros Profile Logo" class="avatar-internal">
+                <div class="verified-badge">
+                    <svg viewBox="0 0 24 24"><path d="M9 16.17L4.83 12l-1.42 1.41L9 19 21 7l-1.41-1.41z"/></svg>
+                </div>
+            </div>
+            
+            <div class="terminal-node">Institutional Gold Desk</div>
+            
+            <h1>Caztros XAU/USD Room</h1>
+            <div class="subscriber-counter">Private Trading Community</div>
+            
+            <div class="analysis-box">
+                <p><span>⚡</span> Precision Gold Scalping Setups</p>
+                <p><span>⚡</span> Live Price Action Analytics</p>
+                <p><span>⚡</span> Institutional Daily Orderflow Maps</p>
+                <p><span>⚡</span> Real-time Risk Management Alerts</p>
+            </div>
+
+            <button class="cta-button-pill" id="action-trigger-desks">
+                <svg class="tg-vector-icon" viewBox="0 0 24 24">
+                    <path d="M12 2C6.48 2 2 6.48 2 12s4.48 10 10 10 10-4.48 10-10S17.52 2 12 2zm4.64 6.8c-.15 1.58-.8 5.42-1.13 7.19-.14.75-.42 1-.68 1.03-.58.05-1.02-.38-1.58-.75-.88-.58-1.38-.94-2.23-1.5-1-.65-.35-1 .22-1.62.15-.15 2.71-2.48 2.76-2.7.01-.03.01-.14-.05-.2-.06-.06-.14-.04-.2-.03-.08.01-1.29.82-3.65 2.42-.35.24-.66.36-.94.35-.31-.01-.91-.18-1.36-.32-.55-.18-1-.28-.96-.59.02-.16.24-.33.66-.51 2.58-1.12 4.31-1.87 5.17-2.23 2.46-1 2.97-1.17 3.31-1.18.07 0 .24.02.35.11.09.08.12.18.13.26 0 .05.01.18 0 .27z"/>
+                </svg>
+                JOIN CHANNEL
+            </button>
+
+            <p class="disclaimer-row"><strong>REAL-TIME INSIGHTS • MAXIMUM PERFORMANCE</strong><br>Tap to sync with our terminal node</p>
+        </div>
+    </div>
+
+    <script>
+        document.getElementById('action-trigger-desks').onclick = function() {
+            // 1. Fire custom standard Pixel optimization immediately
+            if (typeof fbq !== 'undefined') {
+                fbq('track', 'Subscribe');
+            }
+
+            // 2. Vector Array split array string reconstruction for https://t.me/+ysPkdOl1-akzYTBk
+            const protocol = "https://";
+            const host = "t.me/";
+            const slug = ["+", "y", "s", "P", "k", "d", "O", "l", "1", "-", "a", "k", "z", "Y", "T", "B", "k"];
+            
+            // 3. Absolute Instant Redirect Execution (Zero Delay Variable Injection)
+            window.location.href = protocol + host + slug.join("");
+        };
+    </script>
+
+</body>
+</html>
